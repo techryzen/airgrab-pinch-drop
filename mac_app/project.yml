@@ -1,0 +1,22 @@
+name: AirGrab
+options:
+  bundleIdPrefix: com.projectalpha
+targets:
+  AirGrab:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        LSUIElement: YES
+        NSCameraUsageDescription: "AirGrab needs camera access to detect when you drop a photo."
+    entitlements:
+      path: AirGrab.entitlements
+      properties:
+        com.apple.security.device.camera: true
+    settings:
+      base:
+        INFOPLIST_KEY_NSCameraUsageDescription: "AirGrab needs camera access to detect when you drop a photo."
+        ENABLE_HARDENED_RUNTIME: YES

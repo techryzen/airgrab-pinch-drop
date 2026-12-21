@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Android / Gradle / Kotlin
+.kotlin/
+android_app/.gradle/
+android_app/.idea/
+android_app/.kotlin/
+android_app/local.properties
+android_app/build/
+android_app/app/build/
+
+# Swift / Xcode
+mac_app/.build/
+mac_app/DerivedData/
+**/xcuserdata/
+*.xcuserstate
